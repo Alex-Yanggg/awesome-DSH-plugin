@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-think-effort",
+      "url": "https://github.com/mhlywxl/dsh-think-effort",
+      "category": "developer-tools",
+      "description": {"en": "Declarative thinking depths for DeepSeek routes in DSH: Auto resolves to the model-declared default, subagents get their own depth, and cheap host-owned calls drop to Low, with a settings page, a per-request debug overlay, an opt-in adaptive policy and a parallel-work policy.", "zh-CN": "为 DeepSeek 路由声明思考档位并加入 Auto：普通步骤落到模型声明的默认档，子代理可单独设档，廉价调用自动用 Low；另带设置页、逐请求调试悬浮窗、实验性自动难度与并行工作策略。"}
     }
   ]
 }
