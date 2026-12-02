@@ -168,6 +168,8 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 - [dsh-lark-meeting-notifier](https://github.com/yeruizhi/dsh-lark-meeting-notifier) — 飞书会议提醒面板，提供今天/明天视图和多闹钟闪烁提醒。
 
+- [dsh-linear-mcp](https://github.com/fabiomotta0311/dsh-linear-mcp) — 把 DeepSeek Harness 连接到 Linear 官方 MCP 服务器，可在对话中读取和更新 issue、项目与文档；纯配置 bundle，不含运行时代码。
+
 - [dsh-notification](https://github.com/FSMargoo/dsh-notification) — 在 DeepSeek Harness 回合完成时发送桌面通知，并支持按结果和关键词制定规则。
 
 - [dsh-share](https://github.com/hellodigua/dsh-share) — 一键分享 DeepSeek Harness 对话。
