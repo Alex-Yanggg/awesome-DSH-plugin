@@ -139,6 +139,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [dsh-loop](https://github.com/vlln/dsh-loop) — Adds scheduled loops through a /loop command, a loop tool, and an activity status bar.
 
+- [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — A cross-model expert panel for when the main model is stuck: parallel read-only evidence, cross-review, and an optional arbiter dispatch under hard step and active-work budgets; no default roster.
+
 - [mstar-harness](https://github.com/btspoony/mstar-harness) — A skill-driven workflow agent plugin for structured harness-loop engineering.
 
 - [dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate) — Risk-gated approval automation that routes irreversible operations to human approval.
