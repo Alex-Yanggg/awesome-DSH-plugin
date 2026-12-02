@@ -762,6 +762,15 @@
       "description": {"en": "Multi-platform IM gateway for DeepSeek Harness with Feishu, WeCom, and Telegram integrations and per-chat agent sessions.", "zh-CN": "DeepSeek Harness 多平台 IM 网关，集成飞书、企业微信和 Telegram，并提供每聊天独立智能体会话。"}
     },
     {
+      "name": "dsh-linear-mcp",
+      "url": "https://github.com/fabiomotta0311/dsh-linear-mcp",
+      "category": "productivity-collaboration",
+      "description": {
+        "en": "Connects DeepSeek Harness to Linear's official MCP server, so issues, projects, and documents can be read and updated from chat; a configuration-only bundle with no runtime code.",
+        "zh-CN": "把 DeepSeek Harness 连接到 Linear 官方 MCP 服务器，可在对话中读取和更新 issue、项目与文档；纯配置 bundle，不含运行时代码。"
+      }
+    },
+    {
       "name": "dsh-theme-plugin",
       "url": "https://github.com/BeiZi6/dsh-theme-plugin",
       "category": "ui-user-experience",
