@@ -210,6 +210,8 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 - [dsh-emoji](https://github.com/hellodigua/dsh-emoji) — 为 DeepSeek Harness 中的 AI 回复自动添加表情符号。
 
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — 在 DeepSeek Harness 中一句话制作多种风格动态视频：内置 117+ 免费风格（\[lovideo.ai\](https://lovideo.ai)）、16:9/9:16/3:4 本机 Chrome+ffmpeg 渲染、离线/云端配音配乐、风格蒸馏及 MP4/剪映工程导出。
+
 - [dsh-vision](https://github.com/william-jin-cmu/dsh-vision) — 为纯文本 DeepSeek 模型提供连接 OpenAI 兼容视觉语言模型的 view_image 桥接能力。
 
 - [dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) — 提供图像问答、长截图 OCR、UI 还原、视觉定位、像素差异和 Artifacts 能力。

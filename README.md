@@ -190,6 +190,7 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 - [dsh-emoji](https://github.com/hellodigua/dsh-emoji) — Automatically adds emoji to AI replies in DeepSeek Harness.
 
 - [dsh-attachment-vision](https://github.com/endlass/dsh-attachment-vision) — GUI image attachments auto-transcribed to local paths plus a view_image bridge to any OpenAI-compatible VLM — end-to-end vision for text-only DeepSeek models.
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — Create styled motion videos in DeepSeek Harness from one prompt with 117+ free styles from [lovideo.ai](https://lovideo.ai), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline/cloud TTS and music, style distillation, and MP4/Jianying export.
 
 - [dsh-vision](https://github.com/william-jin-cmu/dsh-vision) — Adds a view_image bridge from text-only DeepSeek models to OpenAI-compatible vision-language models.
 
