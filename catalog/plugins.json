@@ -774,7 +774,7 @@
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
     },
     {
-      "name": "Git Diff 审查 · ClaimDiff",
+      "name": "Git Diff & AI Code Review · ClaimDiff",
       "url": "https://github.com/zhiyuanvision-lang/ClaimDiff",
       "category": "developer-tools",
       "description": {"en": "Local Git diff & AI code review panel for DeepSeek Harness: groups massive multi-file AI edits by feature, flags unimplemented claims and silent edits, and lets you commit, revert, or send feedback per feature.", "zh-CN": "DeepSeek Harness 本地 Git Diff 与 AI 代码审查面板：按功能点聚合跨文件改动、预警漏改与暗改，并支持按功能点提交、撤销或批注退回。"}
