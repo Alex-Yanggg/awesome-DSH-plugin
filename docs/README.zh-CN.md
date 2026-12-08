@@ -76,7 +76,7 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 - [dsh-suite](https://github.com/whyihaveyou/dsh-suite) — DSH 插件活目录，提供兼容性 CI、可搜索目录和内置插件商店。
 
-- [Git Diff 审查 · ClaimDiff](https://github.com/zhiyuanvision-lang/ClaimDiff) — DeepSeek Harness 本地 Git Diff 与 AI 代码审查面板：按功能点聚合跨文件改动、预警漏改与暗改，并支持按功能点提交、撤销或批注退回。
+- [Git 代码审查与改动对比 · ClaimDiff](https://github.com/zhiyuanvision-lang/ClaimDiff) — DeepSeek Harness 本地 Git Diff 与 AI 代码审查面板：按功能点聚合跨文件改动、预警漏改与暗改，并支持按功能点提交、撤销或批注退回。
 
 - [plugin-manager](https://github.com/whyihaveyou/dsh-suite/tree/main/packages/plugins/plugin-manager) — DSH Web UI 内置插件商店，支持浏览、搜索、安装、兼容徽章和已装列表。
 
