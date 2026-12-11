@@ -772,6 +772,17 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-market-ru",
+      "url": "https://github.com/Aeroflot2021/dsh-market-ru",
+      "category": "ui-user-experience",
+      "description": {
+        "en": "Russian localization of the DSH Plugin Market: translates catalog plugin descriptions, categories and installed-plugin list, and switches the UI language to Russian. Includes a 15k-phrase dictionary; new plugins are translated on the fly.",
+        "zh-CN": "DSH 插件市场俄语本地化：插件描述、分类、已安装插件列表与界面语言俄化。"
+      },
+      "status": "active",
+      "source": "community"
     }
   ]
 }

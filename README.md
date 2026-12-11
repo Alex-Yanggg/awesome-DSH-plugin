@@ -92,6 +92,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [dsh-input-history](https://github.com/lhh010/dsh-input-history) — Adds terminal-style Ctrl+Up and Ctrl+Down navigation through sent messages while preserving the latest unsent draft.
 
+- [dsh-market-ru](https://github.com/Aeroflot2021/dsh-market-ru) — Russian localization of the DSH Plugin Market: translates catalog plugin descriptions, categories and installed-plugin list, and switches the UI language to Russian. Includes a 15k-phrase dictionary; new plugins are translated on the fly.
+
 - [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) — Branch-based message editing with reroll, retry, and a version timeline for DeepSeek Harness conversations.
 
 - [dsh-minigames](https://github.com/lhh010/dsh-minigames) — Adds an extensible DSH Web UI panel with 18 offline mini-games for breaks while waiting on agent work.
