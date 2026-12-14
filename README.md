@@ -177,6 +177,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [dsh-openbiliclaw](https://github.com/whiteguo233/dsh-openbiliclaw) — Brings the local OpenBiliClaw content-recommendation agent into DSH with a persistent UI and 22 agent-bridge tools.
 
+- [RecallNest](https://github.com/HANPU5838/recallnest) — Local-first long-term memory for DeepSeek Harness: 16 tools, 4 bundled skills, four recall channels (BM25 + local bge-m3 vectors + relation-graph PPR + PRF), explicit relation graph, hash-chained audit log, at-rest encryption for secret-tagged records, and real-replay evaluation; JSONL storage, no data leaves the machine.
+
 - [dsh-session-search](https://github.com/dsh-external/dsh-session-search) — Provides full-text search across DSH, Codex, Claude Code, pi, and OpenCode sessions.
 
 ### Cloud, DevOps & observability
