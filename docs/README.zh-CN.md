@@ -172,6 +172,8 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 - [dsh-share](https://github.com/hellodigua/dsh-share) — 一键分享 DeepSeek Harness 对话。
 
+- [dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) — DeepSeek Harness 的远程访问与端到端加密多机对等组网插件，支持手机 PWA 操控、锁屏 Web Push 以及在配对电脑之间共享会话。
+
 - [plugin-notify](https://github.com/whyihaveyou/dsh-suite/tree/main/packages/plugins/plugin-notify) — 在回合完成、出错或需要审批时发送 IM webhook 和本地通知。
 
 - [plugin-session-export](https://github.com/whyihaveyou/dsh-suite/tree/main/packages/plugins/plugin-session-export) — 将只追加会话日志导出为可读的 Markdown 或 HTML。

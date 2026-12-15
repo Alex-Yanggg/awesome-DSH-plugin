@@ -159,6 +159,7 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 - [plugin-session-export](https://github.com/whyihaveyou/dsh-suite/tree/main/packages/plugins/plugin-session-export) — Exports append-only session logs as Markdown or HTML.
 - [dsh-lark-meeting-notifier](https://github.com/yeruizhi/dsh-lark-meeting-notifier) — A Feishu meeting reminder panel with today/tomorrow views and flashing alarms.
 - [dsh-im-hub](https://github.com/ThreeBody6666/dsh-im-hub) — A multi-platform IM gateway for Feishu, WeCom, and Telegram with per-chat agent sessions.
+- [dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) — Remote access and end-to-end encrypted multi-machine peer mesh for DeepSeek Harness, with mobile PWA control, lock-screen Web Push, and session sharing across paired computers.
 
 ### Data, research & knowledge
 
