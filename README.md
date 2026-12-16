@@ -160,6 +160,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 - [dsh-lark-meeting-notifier](https://github.com/yeruizhi/dsh-lark-meeting-notifier) — A Feishu meeting reminder panel with today/tomorrow views and flashing alarms.
 - [dsh-im-hub](https://github.com/ThreeBody6666/dsh-im-hub) — A multi-platform IM gateway for Feishu, WeCom, and Telegram with per-chat agent sessions.
 
+- [dsh-daylens](https://github.com/zuoyunlai/dsh-daylens) — Tracks Windows foreground-window activity locally and generates daily statistics, optional AI reports and behavioral portraits, and usage reminders.
+
 ### Data, research & knowledge
 
 - [context-doctor](https://github.com/Zhenyu98/dsh-context-doctor) — See exactly what every request carries: token cost of the AGENTS.md chain, skill catalog and tool schemas, with duplicate/conflict detection and actionable pruning tips (Web UI gauge + context_audit tool, read-only).
