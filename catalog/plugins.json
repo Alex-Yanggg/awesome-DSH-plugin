@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-zicode-tools",
+      "url": "https://github.com/ax2/dsh-zicode-tools",
+      "category": "developer-tools",
+      "description": {"en": "A local-first developer toolbox with 20 browser tools for JSON/YAML/TOML, encoding, hashing, JWT verification, cron, CIDR, QR and more, plus DSH settings, chat-selection and composer entry points and a read-only Host tool.", "zh-CN": "本地优先的开发者工具箱：20 个浏览器工具（JSON/YAML/TOML、编码、哈希、JWT 验签、Cron、CIDR、二维码等），并有 DSH 设置页、聊天选区、输入框入口与只读 Host 工具。"}
     }
   ]
 }
