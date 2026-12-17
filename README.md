@@ -72,6 +72,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 - [dsh-settings-plus](https://github.com/oneinitAI/dsh-settings-plus) — Advanced form- and file-level settings management with a plugin settings registration SDK.
 - [dsh-opencodego-usage](https://github.com/BeiZi6/dsh-opencodego-usage) — An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.
 
+- [dsh-zicode-tools](https://github.com/ax2/dsh-zicode-tools) — A local-first developer toolbox with 20 browser tools for JSON/YAML/TOML, encoding, hashing, JWT verification, cron, CIDR, QR and more, plus DSH settings, chat-selection and composer entry points and a read-only Host tool.
+
 ### UI & user experience
 
 - [deepseek-harness-tui](https://github.com/openma-ai/deepseek-harness-tui) — A Rust terminal client that speaks the DSH SDK JSON-RPC protocol directly and runs standalone or as a profile bundle.
