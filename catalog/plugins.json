@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "DomCraft",
+      "url": "https://github.com/gifts1912/frontend-ui-design-linter-domcraft",
+      "category": "developer-tools",
+      "description": {"en": "Local UI linter for HTML, JSX, Vue, CSS and Tailwind that flags AI-slop looks, WCAG contrast and accessibility gaps, and off-grid spacing with 72 rules, points each finding to its source line, and makes no model calls (closed source; source locating and patches need Pro).", "zh-CN": "本机前端 UI 检查：用 72 条规则查出 HTML、JSX、Vue、CSS 与 Tailwind 里的 AI 味设计、WCAG 对比度与无障碍问题和不在网格上的间距，每条标到源码行，不调用模型（闭源；源码定位和补丁需开通 Pro）。"}
     }
   ]
 }

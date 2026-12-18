@@ -43,6 +43,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [deepseek-harness-acp](https://github.com/openma-ai/deepseek-harness-acp) — An ACP profile plugin and standalone server that exposes the full DSH agent to Zed and other ACP clients while sharing DSH credentials and sessions.
 
+- [DomCraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft) — Local UI linter for HTML, JSX, Vue, CSS and Tailwind that flags AI-slop looks, WCAG contrast and accessibility gaps, and off-grid spacing with 72 rules, points each finding to its source line, and makes no model calls (closed source; source locating and patches need Pro).
+
 - [dsh-artifact](https://github.com/william-jin-cmu/dsh-artifact) — A send_artifact tool that validates model-produced files and delivers structured descriptors through the standard dsh event stream for any client to render.
 
 - [dsh-bash-encoding](https://github.com/lhh010/dsh-bash-encoding) — Automatically detects and decodes Bash output encodings including UTF-16LE, UTF-8, and GBK for Windows and WSL.
