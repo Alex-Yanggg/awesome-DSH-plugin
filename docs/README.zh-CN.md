@@ -48,6 +48,8 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 - [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) — 一个为逆向工程和经授权安全研究路由 85 项技能包的 DeepSeek Harness Cordis 插件。
 
+- [DomCraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft) — 本机前端 UI 检查：用 72 条规则查出 HTML、JSX、Vue、CSS 与 Tailwind 里的 AI 味设计、WCAG 对比度与无障碍问题和不在网格上的间距，每条标到源码行，不调用模型（闭源；源码定位和补丁需开通 Pro）。
+
 - [dsh-artifact](https://github.com/william-jin-cmu/dsh-artifact) — 提供 send_artifact 工具，校验模型产出的文件并通过 dsh 标准事件流交付结构化描述子，任何客户端都可按需呈现。
 
 - [dsh-balance-meter](https://github.com/Ghost011118/dsh-balance-meter) — 在 DSH Web 输入框下方实时显示 DeepSeek 账户余额与本场会话花费，自动抓取官方价格并支持峰谷计价。
