@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "ArchLens",
+      "url": "https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens",
+      "category": "developer-tools",
+      "description": {"en": "Indexes a local TypeScript, JavaScript, Python, Go or Rust repository, shows which callers, routes and tests a change affects, and reports circular dependencies (closed source; 5 free uses, then a paid license).", "zh-CN": "索引本机的 TypeScript、JavaScript、Python、Go、Rust 代码库，列出一处改动会影响的调用方、路由和测试，并找出循环依赖（闭源，免费用 5 次后付费）。"}
     }
   ]
 }
