@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-omlx-context-sync",
+      "url": "https://github.com/nuoiosa/dsh-omlx-context-sync",
+      "category": "developer-tools",
+      "description": {"en": "Keeps a DSH profile's contextWindow aligned with the local oMLX server's max_model_len, checked right before each request so compaction fires at the model's true limit.", "zh-CN": "在每次请求前校验 DSH 配置档的 contextWindow 与本地 oMLX 服务的 max_model_len 一致，使压缩在模型真实上下文上限处触发。"}
     }
   ]
 }

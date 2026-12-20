@@ -38,6 +38,7 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 ### Developer tools
 
 - [billion-context-dsh](https://github.com/Tyan66666/billion-context-dsh) — Model-driven context compression (ACP) for DeepSeek Harness, ported from billion-context-pi — the model decides when and what to compress.
+- [dsh-omlx-context-sync](https://github.com/nuoiosa/dsh-omlx-context-sync) — Keeps a DSH profile's contextWindow aligned with the local oMLX server's max_model_len, checked right before each request so compaction fires at the model's true limit.
 
 - [Code2Skill](https://github.com/leechen298/Code2Skill) — Generate Functions, MCP tools, workflow Skills, and offline test packages from user-authorized source code.
 
