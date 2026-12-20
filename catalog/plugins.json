@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-session-queue-marker",
+      "url": "https://github.com/nuoiosa/dsh-session-queue-marker",
+      "category": "ui-user-experience",
+      "description": {"en": "Marks sidebar session rows whose run is queued behind the model stream (hourglass) or waiting for its own background job (pause bars) instead of the native spinner; actively working sessions keep it.", "zh-CN": "为 DSH 侧边栏中排队等待模型流的会话显示沙漏、等待后台任务的会话显示暂停条，替代原生转圈；活跃工作的会话保留原生转圈。"}
     }
   ]
 }
