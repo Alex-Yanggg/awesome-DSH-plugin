@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-reminder-macos-ios",
+      "url": "https://github.com/nuoiosa/dsh-reminder-macos-ios",
+      "category": "productivity-collaboration",
+      "description": {"en": "Pings you through macOS Reminders (iCloud-synced to iPhone) when a session turn ends and you are away from DSH; consolidates pings, cancels on read, deletes itself after a TTL.", "zh-CN": "当会话回合结束而你不在 DSH 时，通过 macOS Reminders（经 iCloud 同步到 iPhone）提醒你；合并提醒、已读取消、到期自动删除。"}
     }
   ]
 }
