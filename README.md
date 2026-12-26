@@ -78,6 +78,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [DSH Better Sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — A sidebar workbench with extensible tabs, file viewing and editing, terminal, Git, and sub-agent tools.
 
+- [DSH Mobile](https://github.com/saya-ch/dsh-mobile) — Open-source plugin and Android app that lets your phone securely reach the DSH session and workspace running on your computer over LAN or a remote tunnel, with device pairing, touch-friendly UI and web push.
+
 - [dsh-annotation](https://github.com/omdsh-dev/dsh-annotation) — Adds Codex-style text annotations: select text, attach a note to the next message, and receive annotation-aware replies.
 
 - [dsh-at-file](https://github.com/FSMargoo/dsh-at-file) — Adds Codex-style @file mentions to search workspace files and attach their contents to prompts.
