@@ -67,6 +67,15 @@
   ],
   "plugins": [
     {
+      "name": "DSH Mobile",
+      "url": "https://github.com/saya-ch/dsh-mobile",
+      "category": "ui-user-experience",
+      "description": {
+        "en": "Open-source plugin and Android app that lets your phone securely reach the DSH session and workspace running on your computer over LAN or a remote tunnel.",
+        "zh-CN": "开源插件与 Android App，让手机通过局域网或远程通道安全接入电脑上的 DSH 会话与工作区。"
+      }
+    },
+    {
       "name": "billion-context-dsh",
       "url": "https://github.com/Tyan66666/billion-context-dsh",
       "category": "developer-tools",
