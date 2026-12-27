@@ -328,6 +328,15 @@
       }
     },
     {
+      "name": "dsh-omp-search",
+      "url": "https://github.com/jiwangyihao/dsh-omp-search",
+      "category": "data-research-knowledge",
+      "description": {
+        "en": "Search the public web with automatic provider fallback, per-engine cooldowns and source attribution.",
+        "zh-CN": "搜索公开网页，支持多源自动回退、逐引擎冷却和结果来源追踪。"
+      }
+    },
+    {
       "name": "dsh-openbiliclaw",
       "url": "https://github.com/whiteguo233/dsh-openbiliclaw",
       "category": "data-research-knowledge",
