@@ -672,6 +672,12 @@
       "description": {"en": "Vision toolkit for DeepSeek Harness with a vision_understand tool bridging text-only DeepSeek models to OpenAI-compatible vision APIs.", "zh-CN": "DeepSeek Harness 视觉工具包：通过 vision_understand 将纯文本 DeepSeek 模型桥接到 OpenAI 兼容视觉 API。"}
     },
     {
+      "name": "DSH Explore",
+      "url": "https://github.com/beacon-ai-labs/dsh-explore",
+      "category": "ai-design-media",
+      "description": {"en": "Searches an AI project gallery from DeepSeek Harness chat and opens interactive games, 3D scenes and dashboards in the sidebar.", "zh-CN": "在 DeepSeek Harness 对话中搜索 AI 作品，在侧边栏试玩小游戏、探索 3D 场景或操作数据看板。"}
+    },
+    {
       "name": "dsh-approval-gate",
       "url": "https://github.com/moon09300731/dsh-approval-gate",
       "category": "agent-automation",

@@ -204,6 +204,8 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 ### AI、设计与媒体
 
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) — 在 DeepSeek Harness 对话中搜索 AI 作品，在侧边栏试玩小游戏、探索 3D 场景或操作数据看板。
+
 - [DSH OpenPencil](https://github.com/ZSeven-W/dsh-openpencil) — 连接 DeepSeek Harness 与 OpenPencil，让智能体创建、编辑、预览和验证可交互的多页面设计画布。
 
 - [dsh-attachment-vision](https://github.com/endlass/dsh-attachment-vision) — GUI 附件图片自动转写为本地路径，并提供连接任意 OpenAI 兼容视觉模型的 view_image 桥接——为纯文本 DeepSeek 模型提供端到端视觉能力。
