@@ -197,6 +197,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [dsh-vision-tools](https://github.com/moon09300731/dsh-vision-tools) — A vision toolkit that bridges text-only DeepSeek models to OpenAI-compatible vision APIs.
 
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) — Searches an AI project gallery from DeepSeek Harness chat and opens interactive games, 3D scenes and dashboards in the sidebar.
+
 ### Business, finance & commerce
 
 - [shopline-ai-toolkit-dsh](https://github.com/lunw/shopline-ai-toolkit-dsh) — A SHOPLINE Developer MCP and agent-skills toolkit for DeepSeek Harness.
