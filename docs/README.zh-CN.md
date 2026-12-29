@@ -196,6 +196,8 @@ DeepSeek Harness Plugin 能让智能体连接工具、服务、设备和可复�
 
 - [dsh-session-search](https://github.com/dsh-external/dsh-session-search) — 支持跨 DSH、Codex、Claude Code、pi 与 OpenCode 会话的全文搜索。
 
+- [dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — 面向 CFD 仿真工作区（Fluent / COMSOL / OpenFOAM）的进度看板与 AI 参谋：阶段门禁/预检、求解器活动、决策台与作业队列；DSH 子代理按 L0–L5 对照工作区文件与手册自动研判（带引用、红队复核），输出态势图、思维导图与研究路线图。
+
 ### 云、DevOps 与可观测性
 
 - [dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) — DeepSeek Harness 会话与当日 API 费用、预算与官方余额统计插件：历史看板、峰谷计价与官方价格一键同步。
