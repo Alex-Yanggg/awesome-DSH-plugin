@@ -179,6 +179,8 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 
 - [dsh-session-search](https://github.com/dsh-external/dsh-session-search) — Provides full-text search across DSH, Codex, Claude Code, pi, and OpenCode sessions.
 
+- [dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — Simulation progress dashboard and AI advisor for CFD workspaces (Fluent / COMSOL / OpenFOAM): stage gates, solver activity, decision ledger and job queue, plus a DSH subagent that reviews the case against workspace files and manuals (L0–L5, with citations, red-team pass, charts, mind map and research roadmap).
+
 ### Cloud, DevOps & observability
 
 - [dsh-harness-ops](https://github.com/fakechris/dsh-harness-ops) — Operations toolkit with A/B snapshot upgrades, automatic recovery, rollback, and a diagnostic self-healing command.
