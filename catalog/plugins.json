@@ -67,6 +67,12 @@
   ],
   "plugins": [
     {
+      "name": "Codebase Graph & Blast Radius · ArchLens",
+      "url": "https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens",
+      "category": "developer-tools",
+      "description": {"en": "Maps local code dependencies and cycles for free. Impact analysis covers three distinct targets for free, then requires Pro for new targets.", "zh-CN": "在本机查看代码依赖和循环依赖，基础图谱免费。影响分析可免费核对 3 个不同目标，之后新目标需 Pro。"}
+    },
+    {
       "name": "billion-context-dsh",
       "url": "https://github.com/Tyan66666/billion-context-dsh",
       "category": "developer-tools",
