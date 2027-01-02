@@ -178,8 +178,7 @@ DeepSeek Harness plugins can connect an agent to tools, services, devices, and r
 - [dsh-openbiliclaw](https://github.com/whiteguo233/dsh-openbiliclaw) — Brings the local OpenBiliClaw content-recommendation agent into DSH with a persistent UI and 22 agent-bridge tools.
 
 - [dsh-session-search](https://github.com/dsh-external/dsh-session-search) — Provides full-text search across DSH, Codex, Claude Code, pi, and OpenCode sessions.
-
-- [dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — Simulation progress dashboard and AI advisor for CFD workspaces (Fluent / COMSOL / OpenFOAM): stage gates, solver activity, decision ledger and job queue, plus a DSH subagent that reviews the case against workspace files and manuals (L0–L5, with citations, red-team pass, charts, mind map and research roadmap).
+- [dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — Simulation dashboard for Fluent, COMSOL and OpenFOAM workspaces in DeepSeek Harness, with a read-only AI reviewer. Shows gate results and solver progress, reviews a case against workspace files and manuals (every [file:line] citation checked for existence and line range), and tracks accepted recommendations against later runs.
 
 ### Cloud, DevOps & observability
 
