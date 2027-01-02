@@ -772,6 +772,12 @@
       "url": "https://github.com/BeiZi6/dsh-opencodego-usage",
       "category": "developer-tools",
       "description": {"en": "An OpenCodeGo quota monitor for the DSH Web GUI with rolling, weekly, and monthly usage views.", "zh-CN": "DSH Web GUI 的 OpenCodeGo 额度监视器，提供滚动、周和月度用量视图。"}
+    },
+    {
+      "name": "dsh-simdesk",
+      "url": "https://github.com/C-Interst/dsh-simdesk",
+      "category": "data-research-knowledge",
+      "description": {"en": "Simulation dashboard for Fluent, COMSOL and OpenFOAM workspaces in DeepSeek Harness, with a read-only AI reviewer. Shows gate results and solver progress, reviews a case against workspace files and manuals (every [file:line] citation checked for existence and line range), and tracks accepted recommendations against later runs.", "zh-CN": "面向 Fluent / COMSOL / OpenFOAM 仿真工作区的 DSH 进度看板与只读 AI 审查助手。展示门禁结果与求解器进度，对照工作区文件和手册核查复现结论（自动核验 [文件:行] 引用是否存在、行号是否越界），并跟踪已采纳建议在后续运行中是否兑现。"}
     }
   ]
 }
